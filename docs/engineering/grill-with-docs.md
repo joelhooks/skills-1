@@ -1,7 +1,7 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=grill-with-docs
+npx skills add mattpocock/skills --skill grill-with-docs
 ```
 
 ```bash

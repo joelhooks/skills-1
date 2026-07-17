@@ -1,7 +1,7 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=wayfinder
+npx skills add mattpocock/skills --skill wayfinder
 ```
 
 ```bash

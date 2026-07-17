@@ -1,7 +1,7 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=grill-me
+npx skills add mattpocock/skills --skill grill-me
 ```
 
 ```bash

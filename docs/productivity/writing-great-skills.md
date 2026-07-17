@@ -1,7 +1,7 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=writing-great-skills
+npx skills add mattpocock/skills --skill writing-great-skills
 ```
 
 ```bash

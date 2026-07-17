@@ -19,7 +19,7 @@ Fill the template below. The **fixed frame** (Quickstart block, source link, `##
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=<name>
+npx skills add mattpocock/skills --skill <name>
 ```
 
 ```bash

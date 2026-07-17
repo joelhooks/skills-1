@@ -1,7 +1,7 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=tdd
+npx skills add mattpocock/skills --skill tdd
 ```
 
 ```bash
